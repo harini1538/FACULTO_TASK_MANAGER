@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  
+}
+  
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: white; /* Light blue background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+  
+.login-page {
+    display: flex;
+    flex-direction: row; /* Change to row for side-by-side layout */
+    justify-content: center;
+    align-items: center;
+}
+  
+.login-container {
+    background-color: #ffffff; /* White background for the login form */
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 600px; /* Increased width of the login container */
+    text-align: center;
+}
+  
+h2 {
+    color: #333333; /* Dark text for heading */
+    margin-bottom: 20px;
+}
+  
+.input-group {
+    margin-bottom: 15px;
+    text-align: left; /* Align label text */
+}
+  
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    color: #666666; /* Gray text for labels */
+}
+  
+input[type='text'],
+input[type='password'] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #dddddd; /* Light border */
+    border-radius: 5px;
+}
+  
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: #00796b; /* Teal color */
+    color: #ffffff; /* White text */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+  
+button:hover {
+    background-color: #004d40; /* Darker shade on hover */
+}
+  
+.forgot-password {
+    margin-top: 10px;
+    color: #00796b; /* Teal color */
+    cursor: pointer;
+}
+  
+.illustration {
+    background-image: url('https://downloads.mlacw.edu.in/filer_public/7b/90/7b90039a-1ad4-4544-9a91-f78e0df165a3/6168283.jpg'); /* Add the path to your illustration image */
+    background-size: cover;
+    background-position: center;
+    height:400px; /* Fixed height for the illustration */
+    width: 600px; /* Increased width of the illustration */
+    border-radius: 15px;
+    margin-left: 20px; /* Space between the form and the illustration */
+}
+  
+/* Responsive styles */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%; /* Full width on small screens */
+    }
+    .illustration {
+        width: 90%; /* Full width for the illustration on small screens */
+        height: 200px; /* Adjust height for small screens */
+        margin-left: 0; /* Remove margin on small screens */
+    }
+}
